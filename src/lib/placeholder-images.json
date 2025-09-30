@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A professional business meeting environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjBtZWV0aW5nfGVufDB8fHx8MTc1OTIyMDgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional meeting"
+    },
+    {
+      "id": "product-one",
+      "description": "A sleek modern gadget representing a product.",
+      "imageUrl": "https://images.unsplash.com/photo-1726900303449-29d016b186ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBnYWRnZXR8ZW58MHx8fHwxNzU5MjUyMTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern gadget"
+    },
+    {
+      "id": "product-two",
+      "description": "A user interacting with a digital interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1758598305216-b8cf416cb5b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaWdpdGFsJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc1OTI1Nzc3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital interface"
+    },
+    {
+      "id": "product-three",
+      "description": "Data analytics dashboard on a screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8MTc1OTI0OTE2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "logo-alpha",
+      "description": "Logo for company Alpha.",
+      "imageUrl": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTkyMDQzNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-beta",
+      "description": "Logo for company Beta.",
+      "imageUrl": "https://images.unsplash.com/photo-1661347998423-b15d37d6f61e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NTkyMDQzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "logo-gamma",
+      "description": "Logo for company Gamma.",
+      "imageUrl": "https://images.unsplash.com/photo-1618588429012-0559f1cbc5aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3Jwb3JhdGUlMjBsb2dvfGVufDB8fHx8MTc1OTI0NzY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate logo"
+    }
+  ]
 }
