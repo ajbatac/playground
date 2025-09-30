@@ -6,7 +6,7 @@ export function Header() {
       <div className="container flex h-14 items-center">
         <div className="mr-4 flex items-center">
           <a href="/" className="mr-6 flex items-center space-x-2">
-            <span className="font-bold font-headline text-lg">AJ</span>
+            <span className="font-bold font-headline text-lg">AJ Batac... </span>
           </a>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
