@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'AJ',
+  title: 'AJ Batac',
   description: 'Professional Services for Your Business',
 };
 
